@@ -1,0 +1,7 @@
+# Test and eval tools. Install inside your virtual environment, from backend/:
+#   python -m pip install -r requirements-dev.txt
+-r requirements.txt
+
+pytest
+# evals/run_eval.py keeps its spans in memory with the SDK, and some tests read them.
+opentelemetry-sdk

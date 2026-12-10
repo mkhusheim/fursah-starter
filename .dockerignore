@@ -1,0 +1,21 @@
+frontend/
+day4/
+.git
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.ruff_cache/
+**/tests/
+**/evals/results/
+**/.env
+**/node_modules/
+**/*.lock
+
+# More secrets and stray output (".env" above does not match .env.local and the like)
+**/.env.*
+**/*.pem
+**/*.key
+**/*.log
+**/nohup.out

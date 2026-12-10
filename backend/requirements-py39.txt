@@ -1,0 +1,17 @@
+# Runtime dependencies. Install them inside your virtual environment:
+#   python -m pip install -r requirements.txt
+# Tests and the eval runner also need requirements-dev.txt; Phoenix tracing needs requirements-observability.txt.
+# When you build your own backend, add the libraries you choose here: the Dockerfile installs this file on Render.
+
+# Web API.
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+# Model calls to OpenRouter.
+httpx
+# Span helper in infrastructure/observability.py. It does nothing until Phoenix is set up.
+opentelemetry-api
+
+# TLS certificates for model calls on macOS and Windows.
+certifi>=2024.0.0
